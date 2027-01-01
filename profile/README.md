@@ -4,7 +4,7 @@
 
 **THINK • CREATE • REPEAT**
 
-An innovation-led builder ecosystem connecting **40,000+ builders**, founders, and industry partners across India &amp; Singapore through **45+ hackathons, buildathons, AI labs, and open-source initiatives**.
+**Nerds Room** (`www.nerdsroom.org`) is an innovation-led open-source &amp; builder ecosystem connecting **40,000+ developers**, founders, and industry partners across India &amp; Singapore through **45+ hackathons, buildathons, AI labs, and [Nerds Winter of Code 2027 (NWoC '27)](https://github.com/Nerds-Room/nwoc-2027)**.
 
 [![Website](https://img.shields.io/badge/Website-nerdsroom.org-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.nerdsroom.org)
 [![NWoC '27](https://img.shields.io/badge/Program-NWoC%20'27-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nerds-Room/nwoc-2027)
@@ -15,10 +15,10 @@ An innovation-led builder ecosystem connecting **40,000+ builders**, founders, a
 
 ---
 
-## About Nerds Room
+## About Nerds Room (India &amp; Singapore)
 
 > *"At Nerds Room, we aren't just a community; we are an engine - an engine that turns raw potential into shipping products."*  
-> Explore everything we're building at **[www.nerdsroom.org](https://www.nerdsroom.org)**
+> Official website: **[www.nerdsroom.org](https://www.nerdsroom.org)** · Flagship Open Source Program: **[Nerds Winter of Code 2027](https://github.com/Nerds-Room/nwoc-2027)**
 
 | Pillar | Scale | Highlights |
 | :--- | :---: | :--- |
