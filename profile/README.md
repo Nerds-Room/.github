@@ -17,13 +17,13 @@ An innovation-led builder ecosystem connecting **40,000+ builders**, founders, a
 
 ## About Nerds Room
 
-> *"At Nerds Room, we aren't just a community; we are an engine — an engine that turns raw potential into shipping products."*  
+> *"At Nerds Room, we aren't just a community; we are an engine - an engine that turns raw potential into shipping products."*  
 > Explore everything we're building at **[www.nerdsroom.org](https://www.nerdsroom.org)**
 
 | Pillar | Scale | Highlights |
 | :--- | :---: | :--- |
-| **Hackathons** | **12+ Hosted** | 24–48 hr building marathons (`Nerds AI Clash`, `Pune Hacks`, `Nerds Hack Days`, `Agent{a}thon`) |
-| **Buildathons** | **15+ Sprints** | 6–12 hr focused problem-solving & rapid prototyping sessions |
+| **Hackathons** | **12+ Hosted** | 24-48 hr building marathons (`Nerds AI Clash`, `Pune Hacks`, `Nerds Hack Days`, `Agent{a}thon`) |
+| **Buildathons** | **15+ Sprints** | 6-12 hr focused problem-solving & rapid prototyping sessions |
 | **Workshops** | **25+ Speakers** | Hands-on sessions across AI, full-stack, Web3 & systems engineering |
 | **Cohorts** | **10+ Active** | Peer-led engineering groups shipping real-world products |
 
@@ -39,9 +39,9 @@ A **high-intensity 15-day open-source shipping sprint** focused on real producti
 | :--- | :--- |
 | **Registration Opens** | **January 1, 2027** |
 | **Projects & Issues Reveal** | **January 15, 2027** |
-| **Contribution Sprint (15 Days)** | **January 16 – January 30, 2027** |
+| **Contribution Sprint (15 Days)** | **January 16 - January 30, 2027** |
 | **Final PR Merge Freeze** | **January 31, 2027** |
-| **Demo Day, Badges & Results** | **February 1 – February 10, 2027** |
+| **Demo Day, Badges & Results** | **February 1 - February 10, 2027** |
 
 ### Quick Links
 - **[NWoC '27 Program Hub & Rules](https://github.com/Nerds-Room/nwoc-2027)**
