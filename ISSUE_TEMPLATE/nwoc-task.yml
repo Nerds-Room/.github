@@ -1,0 +1,38 @@
+name: NWoC '27 Task / Feature
+description: Scoped contribution task for Nerds Winter of Code 2027
+title: "[NWoC] "
+labels: ["nwoc-2027"]
+body:
+  - type: dropdown
+    id: level
+    attributes:
+      label: Difficulty Level
+      options:
+        - "nwoc:L1 (5 pts — bug fix, tests, small UI/docs)"
+        - "nwoc:L2 (12 pts — component, endpoint, CI, integration)"
+        - "nwoc:L3 (25 pts — end-to-end feature, architecture, security)"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Problem / Goal
+      description: Clear description of what needs to be built or fixed.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Bullet list of what must be true for a PR to be merged.
+      placeholder: |
+        - [ ] Feature works locally with steps in README
+        - [ ] Unit tests or screenshot proof included
+        - [ ] No regressions in existing checks
+    validations:
+      required: true
+  - type: textarea
+    id: pointers
+    attributes:
+      label: Helpful Files / Pointers
+      description: Point contributors to relevant folders or docs.
