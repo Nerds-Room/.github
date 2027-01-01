@@ -49,23 +49,20 @@ All open-source tools built under **Nerds Room** live in their own dedicated rep
 
 ---
 
-## Featured Program: Nerds Winter of Code (NWoC '27)
+## Developer Dashboard: Built Local, Shipped for the World
 
-A **high-intensity 15-day open-source shipping sprint** focused on real production PRs, partner problem statements, verifiable badges, and internship pipelines.
+We build **experimental, impactful, MIT-licensed open-source tools** designed for local communities, hackathons, and developers globally:
 
-| Milestone | Date (IST) |
-| :--- | :--- |
-| **Registration Opens** | **January 1, 2027** |
-| **Projects & Issues Reveal** | **January 15, 2027** |
-| **Contribution Sprint (15 Days)** | **January 16 - January 30, 2027** |
-| **Final PR Merge Freeze** | **January 31, 2027** |
-| **Demo Day, Badges & Results** | **February 1 - February 10, 2027** |
+| Repository | Focus | Tech & AI Stack | Status |
+| :--- | :--- | :--- | :---: |
+| [**`nwoc-2027`**](https://github.com/Nerds-Room/nwoc-2027) | NWoC '27 rules, project directory, automated leaderboard & activity tracker | GitHub Actions · Node 22 | `Live` |
+| [**`your-companion-judge`**](https://github.com/Nerds-Room/your-companion-judge) | AI hackathon judging companion with GitHub forensics, BYOK AI & Cognee memory | Next.js 15 · TypeScript · Cognee | `Live` |
+| [**`indic-docs`**](https://github.com/Nerds-Room/indic-docs) | One-click `README.md` translator for 12+ Indian languages (code-block safe) | Next.js 15 · GitHub Action · IndicTrans2 | `Live` |
 
-### Quick Links
-- **[NWoC '27 Documentation & Rules Hub](https://github.com/Nerds-Room/nwoc-2027)**
-- **[Browse All NWoC '27 Project Repositories](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)**
-- **[Open Beginner Issues (`nwoc:L1`)](https://github.com/search?q=org%3ANerds-Room+is%3Aissue+is%3Aopen+label%3Anwoc%3AL1&type=issues)**
-- **[Live Leaderboard](https://github.com/Nerds-Room/nwoc-2027/blob/main/LEADERBOARD.md)**
+### Quick Navigation
+- **[NWoC '27 Control Plane](https://github.com/Nerds-Room/nwoc-2027)** · **[Project Directory](https://github.com/Nerds-Room/nwoc-2027/blob/main/PROJECTS.md)** · **[Activity Tracker](https://github.com/Nerds-Room/nwoc-2027/blob/main/TRACKER.md)**
+- **[Browse All NWoC '27 Repositories](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)** · **[Open Beginner Issues (`nwoc:L1`)](https://github.com/search?q=org%3ANerds-Room+is%3Aissue+is%3Aopen+label%3Anwoc%3AL1&type=issues)**
+- **[Live Leaderboard](https://github.com/Nerds-Room/nwoc-2027/blob/main/LEADERBOARD.md)** · **[Sprint: Jan 16 - Jan 30, 2027](https://github.com/Nerds-Room/nwoc-2027)**
 
 ---
 
