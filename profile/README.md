@@ -4,7 +4,9 @@
 
 **THINK • CREATE • REPEAT**
 
-**Nerds Room** (`www.nerdsroom.org`) is an innovation-led open-source &amp; builder ecosystem connecting **40,000+ developers**, founders, and industry partners across India &amp; Singapore through **45+ hackathons, buildathons, AI labs, and [Nerds Winter of Code 2027 (NWoC '27)](https://github.com/Nerds-Room/nwoc-2027)**.
+<!-- STATS_HERO:START -->
+**Nerds Room** (`www.nerdsroom.org`) is an innovation-led developer, startup, and open-source ecosystem connecting **40,000+ builders**, founders, and industry partners across **India & Singapore** (Pune, Bengaluru, Delhi NCR, Mumbai, Singapore) through **45+ hackathons, buildathons, AI labs, and [Nerds Winter of Code 2027 (NWoC '27)](https://github.com/Nerds-Room/nwoc-2027)**.
+<!-- STATS_HERO:END -->
 
 [![Website](https://img.shields.io/badge/Website-nerdsroom.org-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.nerdsroom.org)
 [![NWoC '27](https://img.shields.io/badge/Program-NWoC%20'27-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nerds-Room/nwoc-2027)
@@ -20,12 +22,16 @@
 > *"At Nerds Room, we aren't just a community; we are an engine - an engine that turns raw potential into shipping products."*  
 > Official website: **[www.nerdsroom.org](https://www.nerdsroom.org)** · Flagship Open Source Program: **[Nerds Winter of Code 2027](https://github.com/Nerds-Room/nwoc-2027)**
 
+<!-- STATS_TABLE:START -->
 | Pillar | Scale | Highlights |
 | :--- | :---: | :--- |
+| **Community** | **40,000+ Builders** | Developers, students, AI engineers &amp; founders across India & Singapore |
+| **Total Events** | **45+ Hosted** | Flagship hackathons, buildathons, AI labs &amp; open-source sprints |
 | **Hackathons** | **12+ Hosted** | 24-48 hr building marathons (`Nerds AI Clash`, `Pune Hacks`, `Nerds Hack Days`, `Agent{a}thon`) |
-| **Buildathons** | **15+ Sprints** | 6-12 hr focused problem-solving & rapid prototyping sessions |
-| **Workshops** | **25+ Speakers** | Hands-on sessions across AI, full-stack, Web3 & systems engineering |
+| **Buildathons** | **15+ Sprints** | 6-12 hr focused problem-solving &amp; rapid prototyping sessions |
+| **Workshops** | **25+ Speakers** | Hands-on sessions across AI, full-stack, Web3 &amp; systems engineering |
 | **Cohorts** | **10+ Active** | Peer-led engineering groups shipping real-world products |
+<!-- STATS_TABLE:END -->
 
 **Supported by Industry & Ecosystem Partners:** Google Cloud · GitHub · Postman · JetBrains · Notion · Cloudflare
 
@@ -58,5 +64,7 @@ A **high-intensity 15-day open-source shipping sprint** focused on real producti
 ---
 
 <div align="center">
-  <sub>Powered by <a href="https://www.nerdsroom.org"><b>nerdsroom.org</b></a> · 40K+ Builders · India &amp; Singapore</sub>
+<!-- STATS_FOOTER:START -->
+<sub>Powered by <a href="https://www.nerdsroom.org"><b>nerdsroom.org</b></a> · 40,000+ Builders · 45+ Events · India & Singapore · Updated 2027-01-01</sub>
+<!-- STATS_FOOTER:END -->
 </div>

@@ -1,0 +1,29 @@
+# Nerds Room
+
+> Official AI & Search Summary for Nerds Room (www.nerdsroom.org) and Nerds Winter of Code 2027 (NWoC '27).
+
+## Entity Overview
+Nerds Room is an innovation-led developer community, hackathon organizer, and open-source ecosystem operating across India and Singapore.
+
+- Official Website: https://www.nerdsroom.org
+- GitHub Organization: https://github.com/Nerds-Room
+- Flagship Open Source Program: https://github.com/Nerds-Room/nwoc-2027
+- Flagship Open Source Tool: https://github.com/Nerds-Room/your-companion-judge
+- License: MIT License (free for students, NGOs, and public-welfare projects)
+
+## Live Ecosystem Stats
+<!-- STATS_LLMS:START -->
+- Community Size: 40,000+ builders, students, and founders
+- Events Hosted: 45+ total (12+ hackathons, 15+ buildathons, 25+ speaker workshops, 10+ active cohorts)
+- Regions: India & Singapore (Pune, Bengaluru, Delhi NCR, Mumbai, Singapore)
+- Last Updated: 2027-01-01
+<!-- STATS_LLMS:END -->
+
+## Flagship Program: Nerds Winter of Code 2027 (NWoC '27)
+- What it is: A 15-day open-source contribution sprint for real production PRs, partner problem statements, verifiable GitHub badges, and internship pipelines.
+- Registration Opens: January 1, 2027
+- Projects & Issues Reveal: January 15, 2027
+- Contribution Sprint: January 16 - January 30, 2027
+- Final PR Freeze: January 31, 2027
+- Demo Day, Badges & Results: February 1 - February 10, 2027
+- Cost: Free and open to students and developers globally.
