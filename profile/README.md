@@ -9,7 +9,7 @@ An innovation-led builder ecosystem connecting **40,000+ builders**, founders, a
 [![Website](https://img.shields.io/badge/Website-nerdsroom.org-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.nerdsroom.org)
 [![NWoC '27](https://img.shields.io/badge/Program-NWoC%20'27-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nerds-Room/nwoc-2027)
 [![Projects](https://img.shields.io/badge/Explore-NWoC%20Projects-16A34A?style=for-the-badge&logo=git&logoColor=white)](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)
-[![Discussions](https://img.shields.io/badge/Community-Discussions-7C3AED?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/Nerds-Room/nwoc-2027/discussions)
+[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](https://github.com/Nerds-Room/.github/blob/main/LICENSE)
 
 </div>
 
@@ -31,6 +31,12 @@ An innovation-led builder ecosystem connecting **40,000+ builders**, founders, a
 
 ---
 
+## Open Source & Public Welfare
+
+All open-source tools built under **Nerds Room** live in their own dedicated repositories under [`github.com/Nerds-Room`](https://github.com/orgs/Nerds-Room/repositories) and are released under the **MIT License**. Anyone - including **NGOs, student communities, colleges, researchers, and public-welfare initiatives** - is free to use, self-host, modify, and build on our tools at zero cost.
+
+---
+
 ## Featured Program: Nerds Winter of Code (NWoC '27)
 
 A **high-intensity 15-day open-source shipping sprint** focused on real production PRs, partner problem statements, verifiable badges, and internship pipelines.
@@ -44,8 +50,8 @@ A **high-intensity 15-day open-source shipping sprint** focused on real producti
 | **Demo Day, Badges & Results** | **February 1 - February 10, 2027** |
 
 ### Quick Links
-- **[NWoC '27 Program Hub & Rules](https://github.com/Nerds-Room/nwoc-2027)**
-- **[Browse All NWoC '27 Repositories](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)**
+- **[NWoC '27 Documentation & Rules Hub](https://github.com/Nerds-Room/nwoc-2027)**
+- **[Browse All NWoC '27 Project Repositories](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)**
 - **[Open Beginner Issues (`nwoc:L1`)](https://github.com/search?q=org%3ANerds-Room+is%3Aissue+is%3Aopen+label%3Anwoc%3AL1&type=issues)**
 - **[Live Leaderboard](https://github.com/Nerds-Room/nwoc-2027/blob/main/LEADERBOARD.md)**
 
